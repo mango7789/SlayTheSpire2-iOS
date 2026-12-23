@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <Nullable>disable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="*.cs;gen/*.cs" />
+    <Reference Include="GodotSharp" HintPath="../../game-refs/GodotSharp.dll" Private="false" />
+    <PackageReference Include="Google.Protobuf" Version="3.28.3" />
+  </ItemGroup>
+</Project>
