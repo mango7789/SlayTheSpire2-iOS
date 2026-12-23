@@ -1,8 +1,22 @@
 # sts2-ios
 
+简体中文 | [English](README_EN.md)
+
 将本地正版 macOS 版《杀戮尖塔 2》（Slay the Spire 2，Godot 4.5.1 + .NET 9）原生移植至 iPhone 的构建工具链与移动端适配工程。
 
 本仓库仅包含构建脚本、静态织入工具、移动端 UI 适配层与手动云存档模块，**不含任何游戏本体、资源包或第三方专有二进制**。
+
+## 界面预览
+
+| 首页（iPhone 真机） | 战斗界面 |
+| :---: | :---: |
+| ![首页](docs/images/home.jpg) | ![战斗界面](docs/images/combat.jpg) |
+| 地图与图例 | 卡牌详情 |
+| ![地图与图例](docs/images/map.jpg) | ![卡牌详情](docs/images/card-inspect.jpg) |
+| Steam 手动云存档比对 | 视频设置与六档界面缩放 |
+| ![Steam 手动云存档](docs/images/cloud-sync.jpg) | ![视频设置](docs/images/settings-video.jpg) |
+| 游戏设置与提示避让 | 操作设置 |
+| ![游戏设置](docs/images/settings-general.jpg) | ![操作设置](docs/images/settings-input.jpg) |
 
 ## 核心特性
 
