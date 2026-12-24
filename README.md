@@ -1,4 +1,4 @@
-# sts2-ios
+# SlayTheSpire2-iOS
 
 简体中文 | [English](README_EN.md)
 
@@ -77,9 +77,3 @@ bash ios-export/package-native.sh
 dotnet run --project tests/PhoneLayout -c Release
 dotnet run --project src/SteamCloud/tests -c Release
 ```
-
-## 开源致谢
-
-- 原生导出与织入框架参考自 [jhaizhou-ops/sts2-ios](https://github.com/jhaizhou-ops/sts2-ios)
-- 移动端安全区、触控滚动与 ASTC 转换脚本参考自 [MikeMikerson/sts2-ios-launcher-public](https://github.com/MikeMikerson/sts2-ios-launcher-public)
-- 云存档同步与离线测试模块参考自 [seungwoo-ji-03/StS2-iOS-Launcher](https://github.com/seungwoo-ji-03/StS2-iOS-Launcher)

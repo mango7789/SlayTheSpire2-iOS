@@ -1,4 +1,4 @@
-# sts2-ios
+# SlayTheSpire2-iOS
 
 [简体中文](README.md) | English
 
@@ -77,9 +77,3 @@ See [docs/IOS_NATIVE.md](docs/IOS_NATIVE.md) for detailed build, Steam pairing, 
 dotnet run --project tests/PhoneLayout -c Release
 dotnet run --project src/SteamCloud/tests -c Release
 ```
-
-## Acknowledgements
-
-- Native export and weaving framework based on [jhaizhou-ops/sts2-ios](https://github.com/jhaizhou-ops/sts2-ios)
-- Mobile safe area, touch scrolling, and ASTC transcoding scripts inspired by [MikeMikerson/sts2-ios-launcher-public](https://github.com/MikeMikerson/sts2-ios-launcher-public)
-- Steam Cloud sync and offline test harness adapted from [seungwoo-ji-03/StS2-iOS-Launcher](https://github.com/seungwoo-ji-03/StS2-iOS-Launcher)
